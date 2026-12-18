@@ -9,7 +9,6 @@ The notebook focuses on the [Iris Dataset](https://raw.githubusercontent.com/mwa
 - `requirements.txt`: the Python packages needed to run the notebook.
 - `AGENTS.md`: the agents file required by the assessment brief.
 - `data/`: the dataset used by the notebook.
-- `img/`: saved plots and figures.
 
 ## Requirements
 - Python 3.13 (developed with 3.13.9)
